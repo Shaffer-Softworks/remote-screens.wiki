@@ -22,6 +22,8 @@ An add-on lays out screens, renders Remote Compose documents and streams them to
 * [[Themes]]
 * [[Standby-and-wake|Standby and wake]]
 * [[Home-Assistant-integration|Home Assistant integration]]
+* [[Device-notifications|Device notifications]]
+* [[Intercom]]
 * [[Alerts-and-cameras|Alerts and cameras]]
 * [[Maps]]
 * [[Player-updates|Player updates]]
