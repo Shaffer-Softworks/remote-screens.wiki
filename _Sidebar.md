@@ -5,6 +5,7 @@
 * [[Kiosk-and-enrollment|Kiosk and enrollment]]
 * [[Editor-guide|Editor guide]]
 * [[Tiles-and-domains|Tiles and domains]]
+* [[Full-page-panels|Full-page panels]]
 * [[Free-form-components|Free-form components]]
 * [[Themes]]
 * [[Standby-and-wake|Standby and wake]]

@@ -1,6 +1,5 @@
 # Alerts and cameras
 
-`remote_screens.show_alert` (or event `remote_screens_alert`) shows a title, level, optional camera and buttons. Live cameras use HLS overlays on capable players; taps still reach the document.
-
-For silent banners, explicit tablet targeting, optional wake, and delivery results, see
-[[Device-notifications|Device notifications]]. Legacy alert defaults remain unchanged.
+- **Alerts** (modal notifications with optional camera) share the player’s live-video decoder with the Cameras page. See [[Device-notifications]].
+- **Cameras full page** lists only the cameras you configure on the tile; tapping a row plays HLS. Details: [[Full-page-panels]].
+- Grid camera tiles and free-form camera images can enable **Live video** (`stream`). Only one live stream plays per page.

@@ -8,8 +8,8 @@ An add-on lays out screens, renders Remote Compose documents and streams them to
 
 | | |
 | --- | --- |
-| ![Player home](https://raw.githubusercontent.com/Shaffer-Softworks/remote-screens/main/docs/screenshots/player-home.png) | ![Player compose](https://raw.githubusercontent.com/Shaffer-Softworks/remote-screens/main/docs/screenshots/player-compose.png) |
-| On the tablet — home | Free-form Compose page |
+| ![Player home](https://raw.githubusercontent.com/Shaffer-Softworks/remote-screens/main/docs/screenshots/player-home.png) | ![Player vacuum](https://raw.githubusercontent.com/Shaffer-Softworks/remote-screens/main/docs/screenshots/player-vacuum.png) |
+| On the tablet — home | Vacuum panel |
 
 ## Guides
 
@@ -18,6 +18,7 @@ An add-on lays out screens, renders Remote Compose documents and streams them to
 * [[Kiosk-and-enrollment|Kiosk and enrollment]]
 * [[Editor-guide|Editor guide]]
 * [[Tiles-and-domains|Tiles and domains]]
+* [[Full-page-panels|Full-page panels]]
 * [[Free-form-components|Free-form components]]
 * [[Themes]]
 * [[Standby-and-wake|Standby and wake]]

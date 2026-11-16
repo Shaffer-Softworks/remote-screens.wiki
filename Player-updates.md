@@ -1,9 +1,7 @@
 # Player updates
 
-When the add-on has a newer APK, the tablet offers to install it. Kiosk tablets can update silently once permitted.
+Tablets download the player APK from the add-on when a newer `versionCode` is available, signed with the same key as the installed app.
 
-To check manually, long press the top bar, open settings, and choose **Check for updates**.
-Updates must use the same signing key as the installed APK. Updating the add-on does not install the APK
-on every tablet or update the HACS integration; keep all three components current for new features.
+After an update the player must complete Hello → Welcome on a fresh WebSocket. If it sits on **Connecting**, force a reconnect (or restart the app). The startup watchdog replaces a socket that never answers Welcome.
 
-The app id changed from `dev.remotescreens.player` to `tech.shaffersoftworks.remotescreens.player` — uninstall the old app (kiosk: factory reset and re-enroll).
+More detail: [addon/DOCS.md](https://github.com/Shaffer-Softworks/remote-screens/blob/main/addon/DOCS.md) (Updating the tablets) and [[Troubleshooting]].

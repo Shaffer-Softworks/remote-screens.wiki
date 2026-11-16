@@ -1,17 +1,7 @@
 # Kiosk and enrollment
 
-**Kiosk lock** keeps the tablet on Remote Screens (strongest as Android *device owner*; otherwise screen pinning). Set a **Kiosk PIN** to unlock locally.
+- **Kiosk lock** keeps the tablet on Remote Screens (lock task when device owner, otherwise screen pinning). Optional **Kiosk PIN** unlocks locally.
+- **QR enroll** (factory-reset tablet, tap Welcome six times) or **adb** (`scripts/enroll-device-owner.sh`). Details and screenshot: [addon/DOCS.md](https://github.com/Shaffer-Softworks/remote-screens/blob/main/addon/DOCS.md#kiosk-lock).
+- **Tablets → ADB** in the editor is wireless debugging / install / logcat for a paired tablet — separate from the enroll script.
 
-![Enroll panel](https://raw.githubusercontent.com/Shaffer-Softworks/remote-screens/main/docs/screenshots/editor-enroll.png)
-
-### QR enrollment
-
-Factory-reset tablet, no Google account. In the editor: **Tablets** → **Enroll a tablet** → optional Wi‑Fi → **Show QR code**. On the Welcome screen, tap six times and scan.
-
-### adb
-
-```sh
-./scripts/enroll-device-owner.sh --fresh remote-screens.apk
-```
-
-Details: [addon/DOCS.md](https://github.com/Shaffer-Softworks/remote-screens/blob/main/addon/DOCS.md#kiosk-lock).
+![Enroll](https://raw.githubusercontent.com/Shaffer-Softworks/remote-screens/main/docs/screenshots/editor-enroll.png)
